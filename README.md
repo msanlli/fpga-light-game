@@ -8,7 +8,7 @@ The design uses a frequency divider to reduce the 50 MHz clock to 4 Hz, which se
 
 The system can be seen in action in this video.
 
-https://github.com/user-attachments/assets/0a80346f-44d6-48d7-ba3d-465fb939bd69
+https://github.com/user-attachments/assets/1107d13d-2ef1-4241-958f-f55edb174ca9
 
 ---
 
